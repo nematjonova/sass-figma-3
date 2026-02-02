@@ -1,0 +1,20 @@
+@import 'nav';
+@import 'header';
+@import 'button';
+@import 'footer';
+@import 'section';
+@import 'main';
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: white;
+font-weight: 600px;
+font-size: 16px;
+line-height: 140%;
+
+}
+
